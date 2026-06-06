@@ -3,7 +3,8 @@
     <head>
         <title>solete</title> 
 
-      <link rel="stylesheet" href="style.css"> <!--external css-->  
+      <link rel="stylesheet" href="style.css"> <!--external css--> 
+      <script src="script.js"></script> <!--external js-->
     
     </head>
 
@@ -143,6 +144,68 @@
         <h1>Responsive Website</h1>
         <p>This is a simple responsive website example.</p>
     </div>
+    <br><br><br><br><br>
+
+    <h1 id="title">hello</h1>//Demo javascript
+    <script>
+        document.getElementById("title").innerHTML = "Welcome";//change text
+        document.getElementById("title").style.color = "red";//change color
+        document.getElementById("title").style.backgroundColor = "blue";//change background color
+    </script>
+    <br><br><br><br><br>
+    <h2 id="title1">hi</h2>//Demo javascript with function
+    <button onclick="changecolor()">apply color</button> //change text and color on button click
+    <script>
+        function changecolor(){ //function to change text and color
+            document.getElementById("title1").style.color = "red";//change color
+            document.getElementById("title1").innerHTML = "welcome";//change text
+        }
+    </script>
+
+    <br><br><br><br><br>
+
+    <h3 id="title2">hello</h3>//Demo javascript with function to show alert message
+    <button onclick="showmessage()">submit</button>
+    <script>
+        alert("welcome to my website");
+        function showmessage(){ //function to show alert message
+            alert("welcome to my website");//show alert message
+        }
+    </script>
+    <br><br><br><br><br>
+
+    <input type="text" id="name" placeholder="Enter your name"> //Demo javascript with function to show input value<br>
+    <input type="email" id="email" placeholder="Enter your email"><br>
+    <input type="password" id="password" placeholder="Enter your password"><br>
+    <input type="number" id="number" placeholder="Enter your number"></br>
+    <button onclick="showName()">submit</button>
+    <script>
+        function showName(){ //function to show input value
+            let name = document.getElementById("name").value; //get input value
+            let email = document.getElementById("email").value;
+            let password = document.getElementById("password").value;   
+            let number = document.getElementById("number").value;
+            alert("welcome " + name + "\nEmail: " + email + "\nPassword: " + password + "\nNumber: " + number);//show alert message with input value
+            
+        }
+    </script>
+    <br><br><br><br><br>
+     <input type="text" id="names" placeholder="Enter your name"><br>
+    <input type="email" id="emails" placeholder="Enter your email"><br>
+    <input type="password" id="passwords" placeholder="Enter your password"><br>
+    <input type="number" id="numbers" placeholder="Enter your number"></br>
+    <button onclick="showName()">submit</button>
+    <p id="output"></p>
+    <script>
+        function showName(){ //function to show input value in console
+            let name = document.getElementById("names").value; //get input value
+            let email = document.getElementById("emails").value;
+            let password = document.getElementById("passwords").value;   
+            let number = document.getElementById("numbers").value;
+            document.getElementById("output").innerHTML = "welcome " + name + "<br>Email: " + email + "<br>Password: " + password + "<br>Number: " + number;
+        }
+    </script>
+    <br><br><br><br><br>
     <footer>
         <p style="text-align: center;">&copy; 2026 Ramesh D. All rights reserved.</p>
 </body>
